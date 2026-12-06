@@ -1,0 +1,62 @@
+# UniFlix 
+
+**UniFlix: Arquitetura de um Sistema Distribuído para Streaming de Vídeos sob Demanda**
+
+Projeto acadêmico desenvolvido para a avaliação A3 da disciplina de Sistemas Distribuídos, do curso de Ciência da Computação da UniSociesc.
+
+## Sobre o projeto
+
+O UniFlix é um protótipo demonstrativo de uma plataforma de streaming. O projeto apresenta uma interface de navegação, catálogo de filmes e séries, detalhes dos títulos, reprodução de vídeo e histórico de visualização.
+
+A proposta também apresenta uma arquitetura distribuída conceitual, utilizando como referência o funcionamento de plataformas de streaming existentes.
+
+## Tecnologias utilizadas
+
+- **HTML5:** estrutura das páginas.
+- **CSS3:** estilização e identidade visual.
+- **JavaScript:** navegação, filtros e funcionalidades.
+- **LocalStorage:** armazenamento local do histórico.
+- **HTML5 Video:** reprodução do vídeo demonstrativo.
+
+## Funcionalidades
+
+- Página inicial com conteúdo em destaque.
+- Catálogo com oito títulos fictícios.
+- Filtros para filmes e séries.
+- Página de detalhes dos conteúdos.
+- Reprodução demonstrativa de vídeo.
+- Registro local do histórico de visualização.
+
+O vídeo utilizado na demonstração é o **Big Buck Bunny**, disponibilizado pela Blender Foundation sob licença Creative Commons Attribution 3.0.
+
+## Estrutura conceitual
+
+A arquitetura proposta considera os seguintes componentes:
+
+- Serviço de Usuários e Autenticação.
+- Serviço de Catálogo.
+- Serviço de Reprodução.
+- Serviço de Histórico.
+- Banco de dados.
+- Armazenamento de vídeos e CDN.
+
+**Observação:** os serviços distribuídos representam uma proposta arquitetural. O protótipo atual funciona localmente no navegador, sem backend ou microsserviços reais.
+
+## Como executar
+
+1. Baixe ou clone este repositório.
+2. Extraia os arquivos, caso tenha baixado o ZIP.
+3. Abra a pasta do projeto.
+4. Execute o arquivo `index.html` no navegador.
+
+Para uma experiência mais adequada, também é possível utilizar a extensão **Live Server** do Visual Studio Code.
+
+## Acesso pela Web
+
+O projeto poderá ser acessado pelo GitHub Pages, após a publicação do repositório.
+
+**Demonstração online:** *link será adicionado após a publicação.*
+
+**Repositório:** *link será adicionado após a publicação.*
+
+---
