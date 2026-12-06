@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UniFlix - Catálogo</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="cabecalho" id="cabecalho"></header>
+
+  <main class="container principal">
+    <div class="pagina-topo">
+      <h1>Catálogo</h1>
+      <span data-indicador="Serviço de Catálogo"></span>
+    </div>
+
+    <div class="filtros" role="group" aria-label="Filtrar por tipo">
+      <button type="button" class="filtro" data-filtro="todos">Todos</button>
+      <button type="button" class="filtro" data-filtro="filme">Filmes</button>
+      <button type="button" class="filtro" data-filtro="serie">Séries</button>
+      <span class="contagem" id="contagem" aria-live="polite"></span>
+    </div>
+
+    <div class="grade" id="lista-catalogo"></div>
+  </main>
+
+  <footer class="rodape" id="rodape"></footer>
+
+  <script src="dados/catalogo.js"></script>
+  <script src="js/comum.js"></script>
+  <script src="js/pagina-catalogo.js"></script>
+</body>
+</html>
